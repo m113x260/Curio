@@ -12,3 +12,5 @@ Le mode hors ligne fonctionne après la première visite sur HTTPS. Les données
 
 ## Fonctionnalités
 8 leçons, 8 questions, quiz par thème, XP, niveaux, série de jours, favoris, historique, recherche, synthèse vocale, export JSON, PWA hors ligne. Pas de compte, publicité ni abonnement. Les rappels push, les illustrations éditoriales et la synchronisation cloud ne sont pas implémentés.
+
+Version 2 : 30 thèmes, 74 fiches courtes, nouveau design. Les nouvelles questions sont des affirmations vrai/faux originales.
